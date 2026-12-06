@@ -103,7 +103,7 @@ The Bluesky post IDs (AT URIs and links), keyword, month and all labels (A, B, C
 
 ## Privacy and ethics
 
-No post text is committed (`data/` and `*CONTAINS_TWEET_TEXT*` are git-ignored). Authors are stored only as salted hashes. Example posts in slides and documents are invented and labelled as such. The raw Bluesky download is deleted after the course; API keys and the Bluesky app password are read from the environment and never written to files.
+No post text is committed (`data/` and `*CONTAINS_TWEET_TEXT*` are git-ignored). In the repository, authors appear only as salted hashes. The ID file submitted with the report contains Bluesky post URIs, which include the author's account ID (DID), because real IDs were requested. The presentation slides show a few real posts as examples, without usernames or handles. The raw Bluesky download is deleted after the course; API keys and the Bluesky app password are read from the environment and never written to files.
 
 ## Acknowledgement
 
